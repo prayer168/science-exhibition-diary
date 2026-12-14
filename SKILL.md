@@ -1,5 +1,7 @@
 ---
 name: science-exhibition-diary
+metadata:
+  version: 1.0.0
 description: Analyze a teacher-selected folder of classroom science-fair photos and videos, preserve evidence boundaries, and prepare a structured Traditional Chinese research-log entry for 黑熊老師科展日誌. Use when the user asks to review class experiment media and create or draft a science-fair diary entry.
 ---
 
